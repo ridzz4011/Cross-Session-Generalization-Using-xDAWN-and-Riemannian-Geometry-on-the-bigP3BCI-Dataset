@@ -1,0 +1,1 @@
+# Cross-Session-Generalization-Using-xDAWN-and-Riemannian-Geometry-on-the-bigP3BCI-Dataset
